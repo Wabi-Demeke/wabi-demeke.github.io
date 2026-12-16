@@ -363,6 +363,8 @@ ul { list-style: none; }
 }
 .conf-group-title i { color: var(--primary); }
 .pub-content h4 { font-size: 1rem; font-weight: 700; color: var(--dark); margin-bottom: 6px; line-height: 1.4; }
+.pub-content h4 a { color: inherit; text-decoration: none; }
+.pub-content h4 a:hover { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
 .pub-authors { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 4px; }
 .corresponding {
   font-size: 0.8rem; font-weight: 600; color: var(--accent);
