@@ -551,15 +551,15 @@ ul { list-style: none; }
 /* ===== Research card figures ===== */
 .research-figure {
   margin: -32px -32px 20px; /* bleed to card edges */
-  height: 190px; overflow: hidden;
+  aspect-ratio: 16 / 9; overflow: hidden;
   border-bottom: 1px solid var(--border);
-  background: var(--light, #f8fafc);
+  background: #fff;
 }
 .research-figure img {
-  width: 100%; height: 100%; object-fit: cover; display: block;
+  width: 100%; height: 100%; object-fit: contain; display: block;
   transition: transform 0.4s ease;
 }
-.research-card:hover .research-figure img { transform: scale(1.04); }
+.research-card:hover .research-figure img { transform: scale(1.02); }
 .research-figure-placeholder {
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   gap: 8px; color: var(--text-muted);
